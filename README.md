@@ -1,0 +1,2 @@
+# Power_Load_Forecast_with_XGBoost
+基于XGBoost预测美国电力负荷情况。数据集来源：National Renewable Energy Laboratory
